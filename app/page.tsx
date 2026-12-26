@@ -1,4 +1,6 @@
 "use client";
+import { Mock } from "./gallery";
+import { designs } from "../lib/designs";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
@@ -8,8 +10,8 @@ export default function Home() {
     <main>
       <section className="hero">
         <Image
-          src="/cover.png"
-          alt="LIGAKI studio campaign in bone and charcoal"
+          src="/hills.png"
+          alt="Geometric prints against the green hills of Rwanda"
           fill
           priority
           sizes="100vw"
@@ -19,20 +21,20 @@ export default function Home() {
           animate={{ y: 0 }}
           transition={{ duration: 0.65 }}
         >
-          <small>Collection 01 &nbsp; / &nbsp; Essentials</small>
+          <small>Collection 01 &nbsp; / &nbsp; Rwanda</small>
           <h1>
-            Wear Your
+            A Thousand
             <br />
-            World.
+            Hills.
           </h1>
-          <Link className="cta" href="/essentials">
+          <Link className="cta" href="/all">
             Explore collection <ArrowRight />
           </Link>
         </motion.div>
       </section>
       <section className="edit">
         <div className="flex items-center justify-between">
-          <h2>Shop by category</h2>
+          <h2>Explore by category</h2>
           <Link href="/all">
             View all <ArrowRight />
           </Link>
@@ -43,10 +45,7 @@ export default function Home() {
               key={x}
               href={"/" + ["men", "women", "kids", "home-living"][i]}
             >
-              <div
-                className="photo"
-                style={{ backgroundPosition: (i * 100) / 3 + "% 0" }}
-              />
+              <Mock d={designs[[1, 0, 2, 3][i]]} />
               {x}
               <ArrowUpRight />
             </Link>
@@ -54,8 +53,8 @@ export default function Home() {
         </div>
       </section>
       <section className="studio">
-        <small>Inside LIGAKI</small>
-        <h2>The design studio</h2>
+        <small>Inspired by Rwanda</small>
+        <h2>Sixteen original prints</h2>
         <Link href="/studio">
           Discover the artwork <ArrowRight />
         </Link>

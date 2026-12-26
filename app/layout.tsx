@@ -12,7 +12,8 @@ import { cookies } from "next/headers";
 import { market } from "./actions";
 export const metadata = {
   title: { default: "LIGAKI — Wear Your World", template: "%s | LIGAKI" },
-  description: "Explore LIGAKI collections for women, men, kids and the home.",
+  description:
+    "Explore Rwandan-inspired LIGAKI designs for women, men, kids and the home.",
 };
 export default async function Layout({
   children,
@@ -41,7 +42,7 @@ export default async function Layout({
   return (
     <html lang="en">
       <body>
-        <div className="bar">Wear Your World. Live Your Style.</div>
+        <div className="bar">Inspired by Rwanda. Designed for the world.</div>
         <header>
           <details className="mobile">
             <summary aria-label="Menu">
@@ -85,6 +86,9 @@ export default async function Layout({
           </div>
           <div>
             {[
+              "Studio",
+              "Pets",
+              "Seasonal",
               "About",
               "Contact",
               "FAQ",
@@ -119,3 +123,4 @@ export default async function Layout({
     </html>
   );
 }
+import "./gallery.css";

@@ -81,7 +81,7 @@ button:hover {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #121c273d, transparent 65%);
+  background: linear-gradient(90deg, #0b1c1880, transparent 65%);
 }
 .hero div {
   z-index: 1;
@@ -100,7 +100,7 @@ h1 {
   margin: 24px 0 36px;
 }
 .hero h1 {
-  font-size: clamp(78px, 7.6vw, 155px);
+  font-size: clamp(58px, 6.7vw, 155px);
   font-weight: 600;
 }
 .cta {
@@ -129,12 +129,7 @@ h2 {
 .edit svg {
   margin-left: 8px;
 }
-.photo {
-  background: url(/edit.png) no-repeat;
-  background-size: 400% auto;
-  aspect-ratio: 3/4;
-  margin-bottom: 16px;
-}
+
 .edit .grid a {
   font-size: 20px;
 }
@@ -241,7 +236,7 @@ footer select {
     background: linear-gradient(transparent 25%, #13131399);
   }
   .hero h1 {
-    font-size: 64px;
+    font-size: clamp(42px, 11vw, 64px);
     margin: 14px 0 24px;
   }
   .icons a:nth-child(2),

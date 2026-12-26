@@ -1,3 +1,4 @@
+import { Gallery, Detail } from "../gallery";
 import Link from "next/link";
 import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
@@ -12,7 +13,7 @@ type Props = {
 };
 const info: Record<string, string> = {
   about:
-    "LIGAKI is a design studio for everyday clothing and objects. Our first collection pairs quiet typography with oversized shapes, drawing its colours from sunlit stone and the city sky.",
+    "LIGAKI draws on Rwandan culture. Our first collection follows the ridges of imigongo reliefs, the woven lines of agaseke baskets and the changing colours of Lake Kivu. We translate these influences into contemporary prints for clothing and everyday objects.",
   faq: "How do I choose a size? Check the measurements in the individual product description. How do I follow an order? Use the private order link in your Shopify confirmation email.",
   shipping:
     "Available destinations and shipping charges are confirmed at checkout. For returns or a damaged delivery, contact us with your order number. Our full returns policy is pending publication.",
@@ -72,7 +73,7 @@ export default async function Page({ params, searchParams }: Props) {
     q = await searchParams,
     [s, h] = slug;
   if (
-    slug.length > (s === "product" ? 2 : 1) ||
+    slug.length > (s === "product" || s === "design" ? 2 : 1) ||
     !slug.every((x) => /^[a-z0-9-]+$/.test(x))
   )
     notFound();
@@ -110,32 +111,8 @@ export default async function Page({ params, searchParams }: Props) {
         <Link href="/contact">Contact us</Link>
       </>,
     );
-  if (s === "studio")
-    return show(
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
-        {[
-          "Essentials",
-          "Urban Culture",
-          "Worldwide",
-          "Abstract",
-          "Nature",
-          "Typography",
-          "Family",
-          "Children",
-        ].map((name, i) => (
-          <Link key={name} href={"/" + name.toLowerCase().replace(" ", "-")}>
-            <Image
-              unoptimized
-              width={800}
-              height={800}
-              alt={name + " print concept"}
-              src={"/design-" + i + ".svg"}
-            />
-            {name}
-          </Link>
-        ))}
-      </div>,
-    );
+  if (s === "design") return <Detail slug={h} />;
+  if (s === "studio") return <Gallery group="studio" />;
   if (s === "admin") {
     if (!u?.labels.includes("admin") || !u.emailVerification) notFound();
     return show(<Admin query={q} />);
@@ -362,6 +339,8 @@ export default async function Page({ params, searchParams }: Props) {
       p.title,
     );
   }
+  if (!ready)
+    return <Gallery group={s} term={typeof q.q === "string" ? q.q : ""} />;
   const search = s === "search";
   const data = ready
     ? await products(

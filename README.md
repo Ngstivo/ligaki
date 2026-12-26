@@ -1,6 +1,6 @@
 # LIGAKI
 
-Independent fashion and home storefront in Next.js App Router. Prelaunch. The campaign photography and eight original vector concepts are creative direction only. No sample inventory is presented for sale.
+Independent fashion and home storefront in Next.js App Router. Prelaunch. The campaign photography and sixteen Rwandan-inspired vector designs are creative direction only. No sample inventory is presented for sale.
 
 ## Local setup
 
@@ -32,3 +32,11 @@ Before accepting orders complete live account, permissions, market, checkout, re
 
 Use the spaced uppercase LIGAKI wordmark with the double-stem L icon at small sizes. Warm ivory #faf9f6, charcoal #191917 and clay #a53622. Arial or Helvetica with tight display spacing, neutral body text and tracked uppercase labels. Keep campaign photographs separate from accurate supplier product images.
 
+
+## A Thousand Hills
+
+Browse /studio for the original artwork, /all for the placement previews and /design/{slug} for print stories. With Shopify disconnected, the category pages show concepts only. Once configured, Shopify takes over the commerce pages. /studio and /design remain accessible.
+
+The sources in public/prints are transparent, scalable SVGs with outlined lettering. The print-files directory contains 4500 × 4500 transparent PNGs with 300 ppi metadata (15 inches square at that density). Run node scripts/exports.mjs to render these again with Sharp. The overview sheet and generated editorial photographs are for reference only. Use echo on dark colours. Check each supplier template for printable dimensions, bleed, contrast, safe area and material before ordering samples. Cap embroidery requires separate digitisation.
+
+The contemporary interpretations reference the Rwanda Cultural Heritage Academy's [imigongo publication](https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Laws___Policies/IMIGONGO.pdf) and the [City of Kigali agaseke programme](https://www.kigalicity.gov.rw/1/agaseke-craft). They do not claim traditional manufacture or artisan endorsement.

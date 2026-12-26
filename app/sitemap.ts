@@ -1,3 +1,4 @@
+import { designs } from "../lib/designs";
 import { products, ready } from "../lib/shop";
 export const dynamic = "force-dynamic";
 export default async function sitemap() {
@@ -18,6 +19,7 @@ export default async function sitemap() {
     "about",
     "faq",
   ];
+  paths.push(...designs.map((d) => "design/" + d.slug), "pets", "seasonal");
   if (ready) {
     let cursor: string | undefined;
     do {
