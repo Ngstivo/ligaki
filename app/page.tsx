@@ -1,5 +1,6 @@
 "use client";
-import { Mock } from "./gallery";
+import { Mock, Grid } from "./wardrobe";
+import { apparel } from "../lib/wardrobe";
 import { designs } from "../lib/designs";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -10,8 +11,8 @@ export default function Home() {
     <main>
       <section className="hero">
         <Image
-          src="/ligaki-hills.png"
-          alt="LIGAKI wordmarks and geometric prints against the green hills of Rwanda"
+          src="/kigali.png"
+          alt="Oxblood hoodie and pine chevron track jacket against the Kigali skyline"
           fill
           priority
           sizes="100vw"
@@ -21,16 +22,25 @@ export default function Home() {
           animate={{ y: 0 }}
           transition={{ duration: 0.65 }}
         >
-          <small>Collection 01 &nbsp; / &nbsp; Rwanda</small>
+          <small>Collection 02 &nbsp; / &nbsp; Rwanda</small>
           <h1>
-            A Thousand
+            The Kigali
             <br />
-            Hills.
+            Edit.
           </h1>
-          <Link className="cta" href="/all">
+          <Link className="cta" href="/kigali-edit">
             Explore collection <ArrowRight />
           </Link>
         </motion.div>
+      </section>
+      <section className="edit latest">
+        <div className="flex items-center justify-between">
+          <h2>New silhouettes</h2>
+          <Link href="/kigali-edit">
+            View all <ArrowRight />
+          </Link>
+        </div>
+        <Grid items={apparel.slice(0, 4)} />
       </section>
       <section className="edit">
         <div className="flex items-center justify-between">
@@ -45,7 +55,7 @@ export default function Home() {
               key={x}
               href={"/" + ["men", "women", "kids", "home-living"][i]}
             >
-              <Mock d={designs[[1, 0, 2, 3][i]]} />
+              <Mock d={[apparel[4], apparel[5], designs[2], designs[3]][i]} />
               {x}
               <ArrowUpRight />
             </Link>

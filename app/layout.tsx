@@ -137,3 +137,4 @@ export default async function Layout({
   );
 }
 import "./gallery.css";
+import "./colour.css";

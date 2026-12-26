@@ -44,3 +44,7 @@ The contemporary interpretations reference the Rwanda Cultural Heritage Academy'
 ## Branded edition
 
 The gallery uses public/branded. The corresponding transparent 4500 × 4500 PNGs are in branded-files. The overview is a reference sheet only. Ink and ivory versions of the standalone wordmark are in public/ligaki-ink.svg and public/ligaki-ivory.svg. Run node scripts/brand.mjs to rebuild the branded files from the original artwork. The lettering is outlined and requires no font installation. Keep the ivory Echo print on a dark background. Check small lettering against the selected print provider’s minimum detail size before production.
+
+## Collection 02 — The Kigali Edit
+
+The prelaunch catalogue includes eight new concepts across six garment shapes. Use /kigali-edit, /jackets, /hoodies, /trousers and /polos. A colour choice travels with a detail URL such as /design/muhazi-10?colour=oxblood. The matching pieces follow the selected palette. The garment photos are generated design studies. Woven borders, zipper panels, embossed cuffs and quilting need supplier validation and potentially custom manufacturing. These images do not establish stock or represent flat production patterns. Source marks are in public/crest-*.svg, public/horizon-*.svg and public/ligaki-*.svg. Run node scripts/gallery.mjs http://localhost:3000 with Shopify disconnected to test all design routes and colour selection links.

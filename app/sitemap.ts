@@ -1,4 +1,4 @@
-import { designs } from "../lib/designs";
+import { wardrobe as designs } from "../lib/wardrobe";
 import { products, ready } from "../lib/shop";
 export const dynamic = "force-dynamic";
 export default async function sitemap() {
@@ -16,6 +16,11 @@ export default async function sitemap() {
     "sale",
     "new-arrivals",
     "studio",
+    "kigali-edit",
+    "hoodies",
+    "trousers",
+    "jackets",
+    "polos",
     "about",
     "faq",
   ];

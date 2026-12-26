@@ -111,7 +111,13 @@ export default async function Page({ params, searchParams }: Props) {
         <Link href="/contact">Contact us</Link>
       </>,
     );
-  if (s === "design") return <Detail slug={h} />;
+  if (s === "design")
+    return (
+      <Detail
+        slug={h}
+        colour={typeof q.colour === "string" ? q.colour : undefined}
+      />
+    );
   if (s === "studio") return <Gallery group="studio" />;
   if (s === "admin") {
     if (!u?.labels.includes("admin") || !u.emailVerification) notFound();

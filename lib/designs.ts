@@ -1,6 +1,6 @@
 export const surfaces = [
   "Oversized tee",
-  "Forest crewneck",
+  "Classic crewneck",
   "Kids’ tee",
   "Linen cushion",
   "Canvas tote",
@@ -12,6 +12,11 @@ export const surfaces = [
 ];
 export const categories: Record<string, string> = {
   all: "All designs",
+  "kigali-edit": "Kigali Edit",
+  hoodies: "Hoodies",
+  trousers: "Trousers",
+  jackets: "Jackets",
+  polos: "Polos",
   men: "Men",
   women: "Women",
   kids: "Kids",
@@ -212,4 +217,13 @@ export const designs = prints
     }),
   )
   .sort((a, b) => a.index - b.index);
-export type Design = (typeof designs)[number];
+export type Design = {
+  id: string;
+  name: string;
+  story: string;
+  surface: number;
+  kind: string;
+  groups: string[];
+  index: number;
+  slug: string;
+};
