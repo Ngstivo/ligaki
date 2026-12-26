@@ -1,0 +1,44 @@
+{
+  "name": "ligaki",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx --test scripts/check.test.ts",
+    "typecheck": "tsc --noEmit",
+    "setup": "node --env-file=.env.local --import tsx scripts/setup.ts",
+    "smoke": "node scripts/smoke.mjs",
+    "lint": "eslint app lib scripts/*.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "description": "",
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "next": "^15.5.31",
+    "node-appwrite": "^33.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.4",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "private": true,
+  "overrides": {
+    "next": {
+      "postcss": "$postcss"
+    }
+  }
+}

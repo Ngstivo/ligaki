@@ -1,0 +1,275 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  background: #faf9f6;
+  color: #171715;
+  font:
+    15px Arial,
+    Helvetica,
+    sans-serif;
+}
+.bar {
+  text-align: center;
+  background: #191917;
+  color: white;
+  font-size: 12px;
+  padding: 9px;
+  letter-spacing: 0.04em;
+}
+header,
+.icons,
+nav,
+footer,
+footer form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.55vw;
+}
+header {
+  height: 80px;
+  padding: 0 4%;
+  position: relative;
+  z-index: 2;
+  background: #fff;
+}
+.logo {
+  font-size: clamp(25px, 2.4vw, 40px);
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  -webkit-text-stroke: 1px;
+}
+nav a,
+.cta,
+small {
+  font-size: clamp(11px, 0.88vw, 14px);
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+nav a:last-child {
+  color: #a53622;
+}
+svg {
+  display: inline;
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.6;
+}
+a:hover,
+button:hover {
+  opacity: 0.72;
+}
+.mobile {
+  display: none;
+}
+.hero {
+  height: clamp(480px, 42vw, 850px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 6%;
+  color: white;
+  background: #56697b;
+}
+.hero img {
+  object-fit: cover;
+  object-position: 65% top;
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #121c273d, transparent 65%);
+}
+.hero div {
+  z-index: 1;
+}
+small {
+  letter-spacing: 0.18em;
+}
+h1,
+h2 {
+  letter-spacing: -0.055em;
+  font-weight: 500;
+  line-height: 0.96;
+}
+h1 {
+  font-size: clamp(48px, 6vw, 108px);
+  margin: 24px 0 36px;
+}
+.hero h1 {
+  font-size: clamp(78px, 7.6vw, 155px);
+  font-weight: 600;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  background: #191917;
+  color: white;
+  min-height: 50px;
+  padding: 0 26px;
+}
+.hero .cta {
+  background: white;
+  color: #171715;
+}
+.edit {
+  padding: 3.5vw 4% 5vw;
+}
+h2 {
+  font-size: clamp(30px, 3vw, 60px);
+}
+.edit > div:first-child {
+  margin-bottom: 26px;
+}
+.edit svg {
+  margin-left: 8px;
+}
+.photo {
+  background: url(/edit.png) no-repeat;
+  background-size: 400% auto;
+  aspect-ratio: 3/4;
+  margin-bottom: 16px;
+}
+.edit .grid a {
+  font-size: 20px;
+}
+.studio {
+  text-align: center;
+  padding: 7vw;
+  background: #e8e4da;
+}
+.studio h2 {
+  margin: 24px;
+}
+footer {
+  align-items: flex-start;
+  padding: 5%;
+  background: #191917;
+  color: white;
+  line-height: 2;
+}
+footer a {
+  display: block;
+}
+footer select {
+  background: #191917;
+}
+.page {
+  min-height: 62vh;
+  padding: 5%;
+  line-height: 1.65;
+}
+.page p,
+.page form {
+  max-width: 620px;
+  margin: 18px 0;
+}
+.page form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.page a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.page input,
+.page select,
+.page textarea {
+  padding: 12px;
+  background: white;
+  border: 1px solid #aaa;
+  max-width: 100%;
+}
+.page img {
+  width: 100%;
+  margin-bottom: 12px;
+}
+.page article {
+  margin: 24px 0;
+  padding: 16px 0;
+  border-top: 1px solid #ccc;
+  overflow-wrap: anywhere;
+}
+.page h2 {
+  margin: 32px 0 16px;
+}
+@media (max-width: 1100px) {
+  header > nav {
+    display: none;
+  }
+  .mobile {
+    display: block;
+  }
+  summary {
+    list-style: none;
+  }
+  nav {
+    position: absolute;
+    background: white;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    padding: 24px;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .icons {
+    gap: 16px;
+  }
+  header {
+    height: 66px;
+  }
+}
+@media (max-width: 720px) {
+  .hero {
+    align-items: flex-end;
+    height: 68svh;
+    min-height: 470px;
+    padding-bottom: 38px;
+  }
+  .hero img {
+    object-position: 72% top;
+  }
+  .hero:after {
+    background: linear-gradient(transparent 25%, #13131399);
+  }
+  .hero h1 {
+    font-size: 64px;
+    margin: 14px 0 24px;
+  }
+  .icons a:nth-child(2),
+  .icons a:nth-child(3) {
+    display: none;
+  }
+  .edit {
+    padding: 36px 5%;
+  }
+  .edit .grid a {
+    font-size: 16px;
+  }
+  .edit svg {
+    width: 16px;
+    margin-left: 2px;
+  }
+  .edit > div:first-child a {
+    font-size: 12px;
+  }
+  footer {
+    display: grid;
+    gap: 24px;
+    padding: 36px 5%;
+  }
+  .studio {
+    padding: 60px 0;
+  }
+  .page {
+    padding: 40px 5%;
+  }
+}
