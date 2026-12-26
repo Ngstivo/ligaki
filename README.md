@@ -40,3 +40,7 @@ Browse /studio for the original artwork, /all for the placement previews and /de
 The sources in public/prints are transparent, scalable SVGs with outlined lettering. The print-files directory contains 4500 × 4500 transparent PNGs with 300 ppi metadata (15 inches square at that density). Run node scripts/exports.mjs to render these again with Sharp. The overview sheet and generated editorial photographs are for reference only. Use echo on dark colours. Check each supplier template for printable dimensions, bleed, contrast, safe area and material before ordering samples. Cap embroidery requires separate digitisation.
 
 The contemporary interpretations reference the Rwanda Cultural Heritage Academy's [imigongo publication](https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Laws___Policies/IMIGONGO.pdf) and the [City of Kigali agaseke programme](https://www.kigalicity.gov.rw/1/agaseke-craft). They do not claim traditional manufacture or artisan endorsement.
+
+## Branded edition
+
+The gallery uses public/branded. The corresponding transparent 4500 × 4500 PNGs are in branded-files. The overview is a reference sheet only. Ink and ivory versions of the standalone wordmark are in public/ligaki-ink.svg and public/ligaki-ivory.svg. Run node scripts/brand.mjs to rebuild the branded files from the original artwork. The lettering is outlined and requires no font installation. Keep the ivory Echo print on a dark background. Check small lettering against the selected print provider’s minimum detail size before production.

@@ -10,8 +10,8 @@ export default function Home() {
     <main>
       <section className="hero">
         <Image
-          src="/hills.png"
-          alt="Geometric prints against the green hills of Rwanda"
+          src="/ligaki-hills.png"
+          alt="LIGAKI wordmarks and geometric prints against the green hills of Rwanda"
           fill
           priority
           sizes="100vw"

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import "./style.css";
 import {
@@ -55,7 +56,13 @@ export default async function Layout({
             </nav>
           </details>
           <Link className="logo" href="/">
-            LIGAKI
+            <Image
+              src="/ligaki-ink.svg"
+              width={152}
+              height={26}
+              unoptimized
+              alt="LIGAKI"
+            />
           </Link>
           <nav>{nav}</nav>
           <div className="icons">
@@ -80,7 +87,13 @@ export default async function Layout({
         <footer>
           <div>
             <Link href="/" className="logo">
-              LIGAKI
+              <Image
+                src="/ligaki-ivory.svg"
+                width={152}
+                height={26}
+                unoptimized
+                alt="LIGAKI"
+              />
             </Link>
             <p>Wear Your World. Live Your Style.</p>
           </div>

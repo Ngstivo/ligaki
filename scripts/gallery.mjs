@@ -38,6 +38,9 @@ for (const path of [
 for (const path of details) {
   const page = await fetch(base + path);
   assert.equal(page.status, 200, path);
-  assert.match(await page.text(), /View full artwork/, path);
+  const html = await page.text();
+  assert.match(html, /View full artwork/, path);
+  const id = path.split("/").pop().split("-")[0];
+  assert.ok(html.includes("/branded/" + id + ".svg"), path);
 }
 console.log(details.size, "details verified");

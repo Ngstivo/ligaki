@@ -4,20 +4,20 @@ import { ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import { categories, collections, designs, Design } from "../lib/designs";
 const positions = [
-  [50, 45, 43],
+  [50, 48, 51],
   [50, 44, 37],
-  [50, 49, 32],
+  [50, 51, 38],
   [50, 50, 59],
-  [50, 65, 41],
+  [50, 65, 49],
   [50, 49, 57],
   [44, 51, 32],
   [51, 50, 45],
-  [50, 39, 23],
-  [50, 44, 28],
+  [50, 39, 32],
+  [50, 44, 32],
 ];
 export function Mock({ d }: { d: Design }) {
   const i = d.surface,
-    [x, y, w] = i === 1 && d.id === "echo" ? [62, 33, 13] : positions[i];
+    [x, y, w] = i === 1 && d.id === "echo" ? [62, 34, 23] : positions[i];
   return (
     <div
       className={i === 9 ? "proof bandana" : "proof"}
@@ -29,8 +29,8 @@ export function Mock({ d }: { d: Design }) {
         unoptimized
         width={450}
         height={450}
-        src={"/prints/" + d.id + ".svg"}
-        alt={d.name + " on " + d.kind}
+        src={"/branded/" + d.id + ".svg"}
+        alt={"LIGAKI " + d.name + " on " + d.kind}
         style={{
           width: w + "%",
           left: x + "%",
@@ -76,12 +76,16 @@ export function Detail({ slug }: { slug?: string }) {
             <Image
               className={"swatch " + d.id}
               unoptimized
-              src={"/prints/" + d.id + ".svg"}
-              alt={d.name}
+              src={"/branded/" + d.id + ".svg"}
+              alt={"LIGAKI " + d.name}
               width={110}
               height={110}
             />
-            <a href={"/prints/" + d.id + ".svg"} target="_blank" rel="noopener">
+            <a
+              href={"/branded/" + d.id + ".svg"}
+              target="_blank"
+              rel="noopener"
+            >
               View full artwork ↗
             </a>
           </div>

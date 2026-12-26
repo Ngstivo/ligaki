@@ -35,10 +35,13 @@ header {
   background: #fff;
 }
 .logo {
-  font-size: clamp(25px, 2.4vw, 40px);
-  font-weight: 900;
-  letter-spacing: 0.12em;
-  -webkit-text-stroke: 1px;
+  display: inline-block;
+  flex: none;
+  width: clamp(122px, 11vw, 190px);
+}
+.logo img {
+  width: 100%;
+  height: auto;
 }
 nav a,
 .cta,
